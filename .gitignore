@@ -1,0 +1,28 @@
+# Secrets (never commit these)
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Build output
+*.o
+*.mod
+*.so
+build/
+dist/
+node_modules/
+
+# System and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs
+*.log
